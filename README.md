@@ -18,29 +18,6 @@
 
 ## 👨‍💻 About Me
 
-```python
-class Developer:
-    """Gulshan Kumar Singh's developer profile."""
-
-    def __init__(self):
-        self.name      = "Gulshan Kumar Singh"
-        self.education = "B.Tech CSE, NSIT Patna"
-        self.interests = [
-            "Quantum-Resistant Cryptography",
-            "Cyber Security & Ethical Hacking",
-            "Full Stack Development",
-        ]
-        self.building  = "Protectron AI"
-        self.learning  = ["Cyber Security", "Ethical Hacking"]
-        self.stack     = ["Python", "React", "Node.js", "MongoDB"]
-
-    def say_hi(self):
-        print(f"Hi, I'm {self.name}! Let's build something secure & useful 🚀")
-
-
-if __name__ == "__main__":
-    Developer().say_hi()
-```
 
 - 🔭 Currently working on **[Protectron AI](https://www.protectron.site/)**
 - 🌱 Currently learning **Cyber Security & Ethical Hacking**
