@@ -18,38 +18,16 @@
 
 ## 👨‍💻 About Me
 
-<h3 align="center">
-Hi, I'm <b>Gulshan Kumar Singh</b> — a B.Tech Computer Science &amp; Engineering student at <b>NSIT Patna</b>.<br/>
-I'm passionate about <b>Cyber Security</b>, <b>Ethical Hacking</b> and <b>Quantum-Resistant Cryptography</b>,<br/>
-and I love building secure, practical software with <b>Python</b> and <b>React</b>.
-</h3>
+I'm **Gulshan Kumar Singh**, a B.Tech Computer Science & Engineering student at **NSIT Patna**. I'm passionate about **cyber security**, **ethical hacking** and **quantum-resistant cryptography**, and I enjoy building secure, practical software with **Python** and **React**. My goal is to grow into a skilled full stack developer with a strong security mindset.
 
-<table align="center">
-  <tr>
-    <td><h3>🎓 Education</h3></td>
-    <td><h3>B.Tech CSE, NSIT Patna</h3></td>
-  </tr>
-  <tr>
-    <td><h3>🔭 Currently working on</h3></td>
-    <td><h3><a href="https://www.protectron.site/">Protectron AI</a></h3></td>
-  </tr>
-  <tr>
-    <td><h3>🌱 Currently learning</h3></td>
-    <td><h3>Cyber Security &amp; Ethical Hacking</h3></td>
-  </tr>
-  <tr>
-    <td><h3>🔐 Interested in</h3></td>
-    <td><h3>Quantum-Resistant Cryptography</h3></td>
-  </tr>
-  <tr>
-    <td><h3>💻 Building with</h3></td>
-    <td><h3>Python &amp; React</h3></td>
-  </tr>
-  <tr>
-    <td><h3>📫 Reach me at</h3></td>
-    <td><h3><a href="mailto:gulshansingh629979@gmail.com">gulshansingh629979@gmail.com</a></h3></td>
-  </tr>
-</table>
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech CSE, NSIT Patna |
+| 🔭 **Currently working on** | [Protectron AI](https://www.protectron.site/) |
+| 🌱 **Currently learning** | Cyber Security & Ethical Hacking |
+| 🔐 **Interested in** | Quantum-Resistant Cryptography |
+| 💻 **Building with** | Python & React |
+| 📫 **Reach me at** | [gulshansingh629979@gmail.com](mailto:gulshansingh629979@gmail.com) |
 
 ---|---|
 | 🎓 **Education** | B.Tech CSE, NSIT Patna |
