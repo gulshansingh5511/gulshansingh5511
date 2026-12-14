@@ -29,14 +29,6 @@ I'm **Gulshan Kumar Singh**, a B.Tech Computer Science & Engineering student at 
 | 💻 **Building with** | Python & React |
 | 📫 **Reach me at** | [gulshansingh629979@gmail.com](mailto:gulshansingh629979@gmail.com) |
 
----|---|
-| 🎓 **Education** | B.Tech CSE, NSIT Patna |
-| 🔭 **Currently working on** | [Protectron AI](https://www.protectron.site/) |
-| 🌱 **Currently learning** | Cyber Security & Ethical Hacking |
-| 🔐 **Interested in** | Quantum-Resistant Cryptography |
-| 💻 **Building with** | Python & React |
-| 📫 **Reach me at** | [gulshansingh629979@gmail.com](mailto:gulshansingh629979@gmail.com) |
-
 ---
 
 ## 🛠️ Tech Stack
