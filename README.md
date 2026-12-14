@@ -1,25 +1,108 @@
-<h1 align="center">Hi 👋, I'm Gulshan Kumar Singh</h1>
-<h3 align="center">Pursuing B.tech CSE from NSIT Patna || Intrested in Quantum-Resistant Cryptography || Entrested in Cyber Security & Ethical Hacking | Aspiring Full Stack Developer | Building Projects with Python & React.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=gulshansingh5511&label=Profile%20views&color=0e75b6&style=flat" alt="gulshansingh5511" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=gulshansingh5511" alt="gulshansingh5511" /></a> </p>
-
-- 🔭 I’m currently working on [Protectron AI](https://www.protectron.site/)
-
-- 🌱 I’m currently learning **Cyber Security & Ethical Hacking**
-
-- 📫 How to reach me **gulshansingh629979@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/gulshansingh5511" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="gulshansingh5511" height="30" width="40" /></a>
-<a href="https://instagram.com/gulshan.kr.singh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="gulshan.kr.singh" height="30" width="40" /></a>
+<!-- ===== HEADER ===== -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Gulshan%20Kumar%20Singh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=CSE%20Undergrad%20%7C%20Cyber%20Security%20%7C%20Full%20Stack%20Developer&descSize=18&descAlignY=58" alt="header" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p align="center">
+  <a href="https://github.com/gulshansingh5511">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=0E75B6&center=true&vCenter=true&width=720&height=50&lines=Hi+%F0%9F%91%8B%2C+I'm+Gulshan+Kumar+Singh;B.Tech+CSE+%40+NSIT+Patna;Exploring+Quantum-Resistant+Cryptography;Learning+Cyber+Security+%26+Ethical+Hacking;Building+with+Python+%26+React;Aspiring+Full+Stack+Developer" alt="Typing SVG" />
+  </a>
+</p>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=gulshansingh5511&show_icons=true&locale=en&layout=compact" alt="gulshansingh5511" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=gulshansingh5511&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  <a href="https://github.com/gulshansingh5511?tab=followers"><img src="https://img.shields.io/github/followers/gulshansingh5511?style=for-the-badge&logo=github&color=0e75b6" alt="Followers" /></a>
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=gulshansingh5511&" alt="gulshansingh5511" /></p>
+---
+
+## 👨‍💻 About Me
+
+```python
+class Gulshan:
+    def __init__(self):
+        self.name       = "Gulshan Kumar Singh"
+        self.education  = "B.Tech CSE, NSIT Patna"
+        self.interests  = ["Quantum-Resistant Cryptography",
+                           "Cyber Security & Ethical Hacking",
+                           "Full Stack Development"]
+        self.building   = "Protectron AI"
+        self.learning   = ["Cyber Security", "Ethical Hacking"]
+        self.stack      = ["Python", "React", "Node.js", "MongoDB"]
+
+    def say_hi(self):
+        print("Let's build something secure & useful! 🚀")
+```
+
+- 🔭 Currently working on **[Protectron AI](https://www.protectron.site/)**
+- 🌱 Currently learning **Cyber Security & Ethical Hacking**
+- 🔐 Interested in **Quantum-Resistant Cryptography**
+- 💻 Building projects with **Python & React**
+- 📫 Reach me at **[gulshansingh629979@gmail.com](mailto:gulshansingh629979@gmail.com)**
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,php&theme=dark" alt="Languages" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,html,css&theme=dark" alt="Web" /><br/>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,firebase,aws&theme=dark" alt="Databases & Cloud" /><br/>
+  <img src="https://skillicons.dev/icons?i=flutter,androidstudio,arduino,linux,git,figma,ai,ps&theme=dark" alt="Tools" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gulshansingh5511&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gulshansingh5511&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=gulshansingh5511&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gulshansingh5511&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Activity Graph" />
+</p>
+
+---
+
+## 🏆 Trophies
+
+<p align="center">
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=gulshansingh5511&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies" />
+  </a>
+</p>
+
+---
+
+## 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gulshansingh5511/gulshansingh5511/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gulshansingh5511/gulshansingh5511/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/gulshansingh5511/gulshansingh5511/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/gulshansingh5511"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/gulshan.kr.singh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="mailto:gulshansingh629979@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.protectron.site/"><img src="https://img.shields.io/badge/Protectron%20AI-0e75b6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Protectron AI" /></a>
+</p>
+
+<p align="center"><i>"Security is not a product, but a process."</i> 🔐</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer" />
+</p>
