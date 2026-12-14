@@ -18,12 +18,16 @@
 
 ## 👨‍💻 About Me
 
+I'm **Gulshan Kumar Singh**, a B.Tech Computer Science & Engineering student at **NSIT Patna**. I'm passionate about **cyber security**, **ethical hacking** and **quantum-resistant cryptography**, and I enjoy building secure, practical software with **Python** and **React**. My goal is to grow into a skilled full stack developer with a strong security mindset.
 
-- 🔭 Currently working on **[Protectron AI](https://www.protectron.site/)**
-- 🌱 Currently learning **Cyber Security & Ethical Hacking**
-- 🔐 Interested in **Quantum-Resistant Cryptography**
-- 💻 Building projects with **Python & React**
-- 📫 Reach me at **[gulshansingh629979@gmail.com](mailto:gulshansingh629979@gmail.com)**
+| | |
+|---|---|
+| 🎓 **Education** | B.Tech CSE, NSIT Patna |
+| 🔭 **Currently working on** | [Protectron AI](https://www.protectron.site/) |
+| 🌱 **Currently learning** | Cyber Security & Ethical Hacking |
+| 🔐 **Interested in** | Quantum-Resistant Cryptography |
+| 💻 **Building with** | Python & React |
+| 📫 **Reach me at** | [gulshansingh629979@gmail.com](mailto:gulshansingh629979@gmail.com) |
 
 ---
 
@@ -61,7 +65,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=gulshansingh5511&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Activity Graph" />
+  <img src="https://ghchart.rshah.org/0e75b6/gulshansingh5511" alt="Contribution Chart" width="90%" />
 </p>
 
 ---
