@@ -19,19 +19,27 @@
 ## 👨‍💻 About Me
 
 ```python
-class Gulshan:
+class Developer:
+    """Gulshan Kumar Singh's developer profile."""
+
     def __init__(self):
-        self.name       = "Gulshan Kumar Singh"
-        self.education  = "B.Tech CSE, NSIT Patna"
-        self.interests  = ["Quantum-Resistant Cryptography",
-                           "Cyber Security & Ethical Hacking",
-                           "Full Stack Development"]
-        self.building   = "Protectron AI"
-        self.learning   = ["Cyber Security", "Ethical Hacking"]
-        self.stack      = ["Python", "React", "Node.js", "MongoDB"]
+        self.name      = "Gulshan Kumar Singh"
+        self.education = "B.Tech CSE, NSIT Patna"
+        self.interests = [
+            "Quantum-Resistant Cryptography",
+            "Cyber Security & Ethical Hacking",
+            "Full Stack Development",
+        ]
+        self.building  = "Protectron AI"
+        self.learning  = ["Cyber Security", "Ethical Hacking"]
+        self.stack     = ["Python", "React", "Node.js", "MongoDB"]
 
     def say_hi(self):
-        print("Let's build something secure & useful! 🚀")
+        print(f"Hi, I'm {self.name}! Let's build something secure & useful 🚀")
+
+
+if __name__ == "__main__":
+    Developer().say_hi()
 ```
 
 - 🔭 Currently working on **[Protectron AI](https://www.protectron.site/)**
@@ -53,6 +61,17 @@ class Gulshan:
 
 ---
 
+## 🏆 Highlights
+
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech-CSE%20%7C%20NSIT%20Patna-0e75b6?style=for-the-badge" alt="Education" />
+  <img src="https://img.shields.io/badge/Focus-Cyber%20Security-red?style=for-the-badge" alt="Focus" />
+  <img src="https://img.shields.io/badge/Interest-Quantum--Resistant%20Crypto-purple?style=for-the-badge" alt="Interest" />
+  <img src="https://img.shields.io/badge/Building-Protectron%20AI-success?style=for-the-badge" alt="Building" />
+</p>
+
+---
+
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -66,16 +85,6 @@ class Gulshan:
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=gulshansingh5511&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Activity Graph" />
-</p>
-
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=gulshansingh5511&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="Trophies" />
-  </a>
 </p>
 
 ---
